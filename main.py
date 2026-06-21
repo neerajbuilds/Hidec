@@ -3,6 +3,8 @@ Hidec 2026 — Production-ready secure folder encryption
 Master Password · PIN per folder · AES-256-GCM · Auto-lock · Backup/Restore
 """
 
+import utils.transport
+import utils.session
 import os
 import shutil
 import subprocess
